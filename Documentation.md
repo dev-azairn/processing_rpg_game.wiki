@@ -79,10 +79,15 @@ Start page when get accessed the game
 ### CharacterBrowser
 Character choosing Page
 
-Method
+Method:
 
 ### Battle
+Battle simulation page
+
+Method:
 
 # Support Class
 
-## File Checker
+## FileManager
+- manage the file by reading or folders in sketch and verify that the file is still appear for `Content` folder (optional for DLC folder).
+- If the .pde file is found in the DLC folder, create a symbolic link to the project directory.
