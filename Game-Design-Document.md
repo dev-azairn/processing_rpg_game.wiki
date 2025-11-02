@@ -20,7 +20,8 @@ The document will show the design of gameplay and user interface to demonstrate 
 
 ## 5.1. Character
 Read on Character Design
-1. John RPG (Swordsman)> 
+1. John RPG (Swordsman)
+***
 Bio: Unknown hero who forgot his past for whatever reason.
 HP: 120
 ATK: 15
