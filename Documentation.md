@@ -16,16 +16,34 @@ Define character's image name
 - `fileExtension`: String
 - `totalSize`: int<br>
 number of frames of sprite action
-- `sprites` PImage[]<br>
+- `sprites`: PImage[]<br>
 set of sprite animation frame
+- `isStop`: boolean<br>
+- `isFlip`: boolean
+- `isLoop`: boolean
 - `currentIndex`: int<br>
 index of frame that is currently working
-- `positionX`: int<br>
+- `posX`: int<br>
 x-position of character  
-- `positionY`: int<br>
-
+- `posY`: int<br>
+y-position of character
 
 Method:
+- `Sprite(String configFileName)`: constructor<br>
+create a sprite from the [configFile]()
+- `Sprite(String characterFolder, String characterAction, String fileExtension, int total)`: constructor<br>
+create a sprite from file information
+- `loadImageData()`: void<br>
+load image to the `sprites` <br>
+**Note!**: can be used on setup() only, for including the loadImage()
+- `loadConfig(String configFileName)`: void<br>
+parse the config information to the sprite folder and file's name information
+- `render()`: void<br>
+render the sprite animation frame on screen, displaying by calculating from center of sprite.
+- `renderNext()`: void<br>
+render the next frame
+- `play()`: void<br>
+
 
 
 ## Unit
