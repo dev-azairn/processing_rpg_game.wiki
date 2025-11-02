@@ -6,10 +6,30 @@
 
 ## Sprite
 The sprite player class from workshop
+Attribute:
+- `characterFolder`: StringDefine<br>
+Define character data folder
+- `characterAction`: Idle<br>
+Define character's action
+- `imageFileName`: String<br>
+Define character's image name
+- `fileExtension`: String
+- `totalSize`: int<br>
+number of frames of sprite action
+- `sprites` PImage[]<br>
+set of sprite animation frame
+- `currentIndex`: int<br>
+index of frame that is currently working
+- `positionX`: int<br>
+x-position of character  
+- `positionY`: int<br>
+
+
+Method:
 
 
 ## Unit
-Field: 
+Attribute: 
 - `name` : String
 - `health`: float
 - `atk`: float
