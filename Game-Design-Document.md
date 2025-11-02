@@ -19,7 +19,6 @@ The document will show the design of gameplay and user interface to demonstrate 
 # 5. Component Design
 
 ## 5.1. Character
-Read on Character Design
 It's quite long, so I made a google docs instead.
 `https://docs.google.com/document/d/16vfQM5n2dDGUAEAg_qX9rxoosnuzSJ9RnfhRk9PF33s/edit?usp=sharing`
 
