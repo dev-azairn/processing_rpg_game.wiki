@@ -18,6 +18,12 @@ The document will show the design of gameplay and user interface to demonstrate 
 
 # 5. Component Design
 
+## 5.1. Character
+Read on Character Design
+
+## 5.2. Button
+
+## 5.3. 
 # 6. Human Interface Design
 
 ## 6.1 Overview of User Interface
